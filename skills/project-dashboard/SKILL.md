@@ -2,7 +2,7 @@
 name: project-dashboard
 description: "Show a structured progress dashboard for a project with percentage complete, blocking items, and status breakdown."
 argument-hint: "<project-slug>"
-model: claude-sonnet-4-6
+model: inherit
 user-invocable: true
 allowed-tools:
   - Read

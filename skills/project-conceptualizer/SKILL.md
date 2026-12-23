@@ -2,7 +2,7 @@
 name: project-conceptualizer
 description: "Develop a complete video project concept from a vague idea: narrative arc, episode structure, visual identity, and production plan. Uses one batched discovery question instead of multi-turn drilling."
 argument-hint: "<project-slug>"
-model: claude-opus-4-7
+model: opus
 user-invocable: true
 allowed-tools:
   - Read

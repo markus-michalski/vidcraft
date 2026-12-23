@@ -2,7 +2,7 @@
 name: asset-collector
 description: "Identify, organize, and verify all required assets for an episode. Checks ASSETS.md against available files and reports what's missing."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

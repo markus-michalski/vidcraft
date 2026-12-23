@@ -16,13 +16,8 @@ import yaml
 PLUGIN_ROOT = Path(__file__).resolve().parent.parent.parent
 SKILLS_DIR = PLUGIN_ROOT / "skills"
 
-VALID_MODELS = frozenset(
-    {
-        "claude-opus-4-7",
-        "claude-sonnet-4-6",
-        "claude-haiku-4-5-20251001",
-    }
-)
+# Aliases only: a fixed ID such as claude-sonnet-4-6 keeps a skill on an old model.
+VALID_MODELS = frozenset({"inherit", "opus", "sonnet", "haiku", "fable"})
 
 REQUIRED_FIELDS = ("name", "description", "user-invocable", "model")
 

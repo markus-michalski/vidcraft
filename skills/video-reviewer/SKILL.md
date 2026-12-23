@@ -2,7 +2,7 @@
 name: video-reviewer
 description: "Comprehensive post-generation review of a video episode. Checks pacing, visual consistency, narration quality, brand compliance, and accessibility."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-opus-4-7
+model: opus
 user-invocable: true
 allowed-tools:
   - Read

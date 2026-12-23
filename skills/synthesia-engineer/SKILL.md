@@ -2,7 +2,7 @@
 name: synthesia-engineer
 description: "Optimize scripts and settings for Synthesia video generation. Formats content for Synthesia's slide-based structure."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

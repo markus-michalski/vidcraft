@@ -2,7 +2,7 @@
 name: new-project
 description: "Create a new video project with directory structure and templates. Use IMMEDIATELY when the user says 'new project', 'neues Projekt', or similar."
 argument-hint: "<project-title> <video-type>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

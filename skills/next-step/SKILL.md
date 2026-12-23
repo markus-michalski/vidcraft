@@ -2,7 +2,7 @@
 name: next-step
 description: "Analyze project state and recommend the optimal next action. Use when the user asks 'what should I do next?' or 'was kommt als nächstes?'"
 argument-hint: "[project-slug]"
-model: claude-sonnet-4-6
+model: inherit
 user-invocable: true
 allowed-tools:
   - Read

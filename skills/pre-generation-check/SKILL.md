@@ -2,7 +2,7 @@
 name: pre-generation-check
 description: "Run all quality gates before sending an episode to HeyGen/Synthesia for generation. Blocks if critical issues are found."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

@@ -1,7 +1,7 @@
 ---
 name: configure
 description: "Set up or edit the VidCraft configuration file interactively. Use on first-time setup or when changing settings."
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

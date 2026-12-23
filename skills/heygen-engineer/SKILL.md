@@ -2,7 +2,7 @@
 name: heygen-engineer
 description: "Optimize scripts and settings for HeyGen video generation. Formats content for HeyGen's scene structure, selects avatars, and configures generation settings."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

@@ -2,7 +2,7 @@
 name: script-reviewer
 description: "Review scripts against a 14-point quality checklist before generation. Use before sending to HeyGen/Synthesia."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

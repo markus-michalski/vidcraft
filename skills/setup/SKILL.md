@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "First-time setup: create virtual environment, install dependencies, and configure VidCraft."
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

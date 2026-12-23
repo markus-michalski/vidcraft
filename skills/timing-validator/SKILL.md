@@ -2,7 +2,7 @@
 name: timing-validator
 description: "Quick validation of episode timing against video type conventions. Checks total duration, scene durations, and pacing rhythm."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-haiku-4-5-20251001
+model: inherit
 user-invocable: true
 allowed-tools:
   - Read

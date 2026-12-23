@@ -2,7 +2,7 @@
 name: accessibility-checker
 description: "Check video content for accessibility: subtitle readiness, reading pace, jargon level, color contrast, and inclusive language."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

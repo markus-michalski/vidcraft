@@ -2,7 +2,7 @@
 name: brand-checker
 description: "Verify brand consistency across an episode: tone of voice, visual identity, terminology, and style guide compliance."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read
