@@ -62,11 +62,7 @@ class TestSkillStructure:
         text = skill_path.read_text(encoding="utf-8")
         end = text.index("---", 3)
         meta = yaml.safe_load(text[3:end])
-        valid_models = {
-            "claude-opus-4-7",
-            "claude-sonnet-4-6",
-            "claude-haiku-4-5-20251001",
-        }
+        valid_models = {"inherit", "opus", "sonnet", "haiku", "fable"}
         assert meta["model"] in valid_models, (
             f"{skill_path}: Invalid model '{meta['model']}'. Valid: {valid_models}"
         )

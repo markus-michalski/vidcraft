@@ -2,7 +2,7 @@
 name: avatar-selector
 description: "Recommend the optimal avatar based on target audience, video type, language, and brand. Provides platform-specific avatar IDs and voice settings."
 argument-hint: "<project-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

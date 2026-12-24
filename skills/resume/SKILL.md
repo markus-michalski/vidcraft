@@ -2,7 +2,7 @@
 name: resume
 description: "Resume work on a video project — shows detailed status and recommends next steps."
 argument-hint: "<project-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

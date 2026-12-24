@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Windows compatibility: OS-agnostic `bin/run-server`/`run-server.cmd` MCP launch wrapper, `.gitattributes` EOL pinning, `py -3` interpreter fallback and write-then-run pattern in `/vidcraft:setup`, `tests/smoke/test_cross_platform.py` regression suite, `windows-latest` CI job
 
 ### Changed
+- Skills name their model by alias (`opus`, `sonnet`, `haiku`) instead of a fixed version, so they follow the current Claude generation. Short lookup and data-entry skills use `inherit` and stay on the session model, which avoids re-reading the conversation without cache. A smoke test rejects fixed model IDs in skill frontmatter
 - `.mcp.json` now launches via `bin/run-server` instead of a hardcoded POSIX venv path
 
 ### Deprecated
@@ -23,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Nothing yet
 
 ### Security
-- Nothing yet
+- Update `pypdf` from 6.21.2 to 7.2.0, which fixes eight known vulnerabilities
 
 ## [1.3.2] - 2026-05-27
 

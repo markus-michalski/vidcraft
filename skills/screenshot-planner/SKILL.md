@@ -2,7 +2,7 @@
 name: screenshot-planner
 description: "Define screenshot positions, screen recording segments, and visual asset requirements per scene. Use after storyboard is complete to prepare asset collection."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

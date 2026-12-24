@@ -2,7 +2,7 @@
 name: subtitle-generator
 description: "Generate subtitles from final video using OpenAI Whisper, translate to English, and prepare SRT files for YouTube upload."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

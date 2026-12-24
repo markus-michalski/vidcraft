@@ -1,7 +1,7 @@
 ---
 name: session-start
 description: "Initialize a VidCraft session — verify setup, load config, check state, and report project status."
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

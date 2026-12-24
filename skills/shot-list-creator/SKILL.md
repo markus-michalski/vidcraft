@@ -2,7 +2,7 @@
 name: shot-list-creator
 description: "Create a detailed shot list from storyboard — maps every visual moment with shot type, duration, and asset reference. Production-ready checklist for generation."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

@@ -2,7 +2,7 @@
 name: voice-checker
 description: "Scan narration text for AI-written patterns: abstract noun stacking, over-explained metaphors, cliche escalation, and generic filler. Advisory only — flags issues, does not rewrite."
 argument-hint: "<project-slug> <episode-slug>"
-model: claude-sonnet-4-6
+model: sonnet
 user-invocable: true
 allowed-tools:
   - Read

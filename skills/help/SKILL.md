@@ -1,7 +1,7 @@
 ---
 name: help
 description: "Show available skills, common workflows, and quick reference for VidCraft. Use when the user asks for help or what skills are available."
-model: claude-haiku-4-5-20251001
+model: inherit
 user-invocable: true
 allowed-tools:
   - Read
