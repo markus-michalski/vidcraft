@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Nothing yet
 
 ### Security
-- Nothing yet
+- Update `pypdf` from 6.21.2 to 7.2.0, which fixes eight known vulnerabilities
 
 ## [1.3.2] - 2026-05-27
 

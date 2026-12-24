@@ -31,7 +31,9 @@ jobs:
 
       - name: Audit dependencies for CVEs
         run: |
-          pip-audit --requirement requirements.txt
+          # CVE-2026-137940 (Pillow, ImageMath divide/modulo) has no fixed version yet.
+          # ImageMath is not used here. Remove the exception once a fixed Pillow is out.
+          pip-audit --requirement requirements.txt --ignore-vuln CVE-2026-137940
 
       - name: Lint with ruff
         run: |
